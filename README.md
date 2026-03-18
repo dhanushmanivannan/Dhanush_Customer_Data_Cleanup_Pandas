@@ -24,3 +24,8 @@ The final cleaned dataset was reduced to 11 rows and expanded to 9 well-structur
 Clean, structured, and analysis-ready dataset
 Original data preserved via DataFrame copying
 Well-documented code for easy understanding and reuse
+
+🛠️ Tools Used
+- Python 3.x
+- Pandas
+- Jupyter Notebook
